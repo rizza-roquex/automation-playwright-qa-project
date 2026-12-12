@@ -18,7 +18,7 @@ automationexercise-playwright/
 │   ├── BasePage.js
 │   ├── HomePage.js
 │   ├── LoginPage.js
-│   ├── SignupPage.js
+│   ├── SignUpPage.js
 │   ├── ProductsPage.js
 │   ├── ProductDetailPage.js
 │   ├── CartPage.js
