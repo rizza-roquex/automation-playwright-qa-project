@@ -1,7 +1,7 @@
 export const newUser = {
     // Screen 1 (/login)
     name: 'QA Test',
-    email: `qatestjohndoe+4@gmail.com`,
+    email: `qatestjohndoe+5@gmail.com`,
 
     // Screen 2 (/signup) - Account Information
     title: 'Mr',
