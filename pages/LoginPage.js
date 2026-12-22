@@ -25,6 +25,9 @@ export class LoginPage {
         await this.signupEmail.fill(email);
         await this.signupButton.click();
     }
+    async openAutomationExercisePage() {
+        await this.page.goto('https://automationexercise.com/');
+    }
     async openLoginPage() {
         await this.page.goto('https://automationexercise.com/login');
     }
