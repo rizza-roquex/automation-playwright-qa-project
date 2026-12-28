@@ -1,7 +1,7 @@
 export const newUser = {
     // Screen 1 (/login)
     name: 'QA Test',
-    email: `xowado4957@nspremium.com`,
+    email: `uzegv10ntr@ripelane.com`,
 
     // Screen 2 (/signup) - Account Information
     title: 'Mr',
@@ -26,6 +26,6 @@ export const newUser = {
 export const existingUser = {
     // Login credentials
 
-    email: 'xowado4957@nspremium.com',
+    email: 'uzegv10ntr@ripelane.com',
     password: 'Test@12345',
 };

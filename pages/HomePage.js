@@ -4,6 +4,7 @@ export class HomePage {
 
         // Automation Exercise homepage locators
         this.deleteAccountLink = page.getByRole('link', { name: 'Delete Account'});
+        this.accountDeleted = page.getByRole()
 
     }
     // Methods
